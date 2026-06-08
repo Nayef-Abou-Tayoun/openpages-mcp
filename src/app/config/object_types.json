@@ -75,17 +75,29 @@
         "fields": [
           "OPSS-Rsk:Status",
           "OPSS-Rsk:RiskLevel",
-          "OPSS-Rsk:Owner"
+          "OPSS-Rsk:Owner",
+          "CTB-Risk:RiskAptStmnt",
+          "CTB-ORM-NIRA-Risk:SecLnCmnt",
+          "OPSS-Risk-Qual:Inherent Impact",
+          "OPSS-Risk-Qual:Inherent Likelihood",
+          "OPSS-Risk-Qual:Inherent Risk Rating",
+          "CTB-Risk:CtlEffRt",
+          "CTB-Risk:CtlEffRtOv",
+          "OPSS-Risk-Qual:Residual Risk Rating"
         ],
-        "_comment": "USED BY: Published resources (all modes) + Type-based upsert_risk tool. Individual fields listed. Could use '@OPSS-Rsk' to include all OPSS-Rsk fields, or mix: ['@OPSS-Rsk', 'OtherGroup:Field']"
+        "_comment": "USED BY: Published resources (all modes) + Type-based upsert_risk tool. Added risk assessment fields: Risk Appetite Statement, 2nd Line Commentary, Inherent Impact/Likelihood/Rating, Control Effectiveness Rating/Override, and Residual Risk Rating"
       },
       "type_based_query_filters": {
         "fields": [
           "OPSS-Rsk:Status",
           "OPSS-Rsk:RiskLevel",
-          "OPSS-Rsk:Owner"
+          "OPSS-Rsk:Owner",
+          "OPSS-Risk-Qual:Inherent Impact",
+          "OPSS-Risk-Qual:Inherent Likelihood",
+          "OPSS-Risk-Qual:Inherent Risk Rating",
+          "OPSS-Risk-Qual:Residual Risk Rating"
         ],
-        "_comment": "USED BY: Type-based query_risks tool ONLY. Individual fields for query filters"
+        "_comment": "USED BY: Type-based query_risks tool ONLY. Added key risk assessment fields for filtering"
       }
     },
     {
